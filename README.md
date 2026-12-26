@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/readme/hero.svg" width="100%" alt="Campus Mithra: your friend on campus, in your language. Built for BIET, Davanagere."></p>
 
 <p align="center">
-  <a href="https://campus-mithra.vercel.app"><img src="https://img.shields.io/badge/Live_website-56b49c?style=for-the-badge&logo=vercel&logoColor=white" alt="Live website"></a>
+  <a href="https://campus-mithra.vercel.app/"><img src="https://img.shields.io/badge/Live_website-56b49c?style=for-the-badge&logo=vercel&logoColor=white" alt="Live website"></a>
   <a href="https://campus-mithra.vercel.app/app"><img src="https://img.shields.io/badge/Android_app-7d8dd6?style=for-the-badge&logo=android&logoColor=white" alt="Android app"></a>
   <a href="docs/SETUP.md"><img src="https://img.shields.io/badge/Setup_guide-ee7a22?style=for-the-badge&logo=readme&logoColor=white" alt="Setup guide"></a>
   <img src="https://img.shields.io/badge/Team-Tony_Stark-d9472b?style=for-the-badge&labelColor=1d1a16" alt="Team Tony Stark">
@@ -11,6 +11,8 @@
   A voice kiosk, website, student app and admin dashboard for <b>Bapuji Institute of Engineering and Technology, Davanagere</b>.<br>
   Ask in English, ಕನ್ನಡ or हिन्दी. Get an answer from BIET's own records. Walk there with your phone.
 </p>
+
+<h3 align="center">🌐 Live: <a href="https://campus-mithra.vercel.app/">campus-mithra.vercel.app</a></h3>
 
 ## How it works
 

@@ -1,5 +1,3 @@
-<h2 align="center">🌐 Live: <a href="https://campus-mithra.vercel.app/">https://campus-mithra.vercel.app/</a></h2>
-
 <p align="center"><img src="docs/readme/hero.svg" width="100%" alt="Campus Mithra: your friend on campus, in your language. Built for BIET, Davanagere."></p>
 
 <p align="center">
@@ -124,3 +122,5 @@ flutter run --dart-define-from-file=.env
 </details>
 
 <p align="center"><img src="docs/readme/footer.svg" width="100%" alt="Developed by Yadava HC, team Tony Stark, for BIET Davanagere"></p>
+
+<h2 align="center">🌐 Live: <a href="https://campus-mithra.vercel.app/">https://campus-mithra.vercel.app/</a></h2>

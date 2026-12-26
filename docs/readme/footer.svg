@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Developed by Yadava HC, team Tony Stark, for BIET Davanagere" font-family="'Segoe UI','Noto Sans','Noto Sans Kannada','Noto Sans Devanagari','Nirmala UI',Helvetica,Arial,sans-serif">
+<title>Developed by Yadava HC, team Tony Stark, for BIET Davanagere</title>
+<style>.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px)}}
+.eye{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.mouth{animation:talk .42s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}@keyframes talk{from{transform:scaleY(.3)}to{transform:scaleY(1)}}
+.wave{animation:wave 1s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:0% 100%}@keyframes wave{from{transform:rotate(-14deg)}to{transform:rotate(18deg)}}
+.tas{animation:tas 1.5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0}@keyframes tas{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}.s1{animation:s 9s linear infinite;transform-box:fill-box;transform-origin:center}.s2{animation:s 14s linear infinite reverse;transform-box:fill-box;transform-origin:center}@keyframes s{to{transform:rotate(360deg)}}.co{animation:co 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes co{50%{transform:scale(1.16);opacity:.75}}.sh{animation:sh 3.5s ease-in-out infinite alternate}@keyframes sh{to{fill:#f1bd3b}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="r"><rect width="1200" height="260" rx="28"/></clipPath>
+<g clip-path="url(#r)"><rect width="1200" height="260" fill="#1d1a16"/>
+<g transform="translate(170 130)"><circle class="s1" r="84" fill="none" stroke="#7fe3f5" stroke-width="10" stroke-dasharray="36 16.8"/><circle class="s2" r="62" fill="none" stroke="#7fe3f5" stroke-width="5" stroke-dasharray="20 12.5"/><circle r="44" fill="#173c47"/><circle class="co" r="30" fill="#c9f7ff"/></g>
+<text x="600" y="84" font-size="19" font-weight="700" fill="#ea8cc1" text-anchor="middle" letter-spacing="4">DEVELOPED BY</text>
+<text class="sh" x="600" y="144" font-size="58" font-weight="900" fill="#fff" text-anchor="middle">Yadava HC</text>
+<text x="600" y="184" font-size="22" font-weight="700" fill="#7fe3f5" text-anchor="middle">Team Tony Stark</text>
+<text x="600" y="216" font-size="17" fill="#d8cdbb" text-anchor="middle">Campus Mithra for BIET, Davanagere</text>
+<circle cx="1030" cy="132" r="104" fill="#ea8cc1"/><g transform="translate(1030 126) scale(0.58)"><g class="bob" stroke="#1d1a16" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<g class="wave"><path d="M72 128 L112 92" stroke-width="24"/><path d="M72 128 L112 92" stroke="#56b49c" stroke-width="15"/><circle cx="114" cy="88" r="13" fill="#56b49c"/></g>
+<path d="M-70 130 L-96 164" stroke-width="24"/><path d="M-70 130 L-96 164" stroke="#56b49c" stroke-width="15"/>
+<rect x="-14" y="78" width="28" height="24" fill="#1d1a16"/>
+<rect x="-70" y="98" width="140" height="92" rx="34" fill="#56b49c"/>
+<circle cx="-94" cy="10" r="13" fill="#1d1a16"/><circle cx="94" cy="10" r="13" fill="#1d1a16"/>
+<rect x="-92" y="-66" width="184" height="150" rx="46" fill="#ee7a22"/><rect x="-70" y="-44" width="140" height="106" rx="30" fill="#1d1a16"/>
+<g stroke="none"><g class="eye"><circle cx="-32" cy="-6" r="20" fill="#fff"/><circle cx="-29" cy="-5" r="11" fill="#1d1a16"/><circle cx="-25" cy="-10" r="4" fill="#fff"/></g>
+<g class="eye"><circle cx="32" cy="-6" r="20" fill="#fff"/><circle cx="29" cy="-5" r="11" fill="#1d1a16"/><circle cx="33" cy="-10" r="4" fill="#fff"/></g>
+<circle cx="-52" cy="26" r="8" fill="#ea8cc1"/><circle cx="52" cy="26" r="8" fill="#ea8cc1"/><ellipse class="mouth" cx="0" cy="36" rx="15" ry="11" fill="#d9472b"/></g>
+<path d="M-50 -92 L50 -92 L46 -62 L-46 -62 Z" fill="#1d1a16"/><path d="M0 -134 L104 -100 L0 -68 L-104 -100 Z" fill="#1d1a16"/>
+<g class="tas"><path d="M80 -102 L80 -58" stroke="#f1bd3b"/><circle cx="80" cy="-54" r="6" fill="#f1bd3b" stroke="none"/></g>
+<text x="0" y="160" font-size="44" font-weight="800" text-anchor="middle" fill="#fff" stroke="none">M</text></g></g></g>
+</svg>
